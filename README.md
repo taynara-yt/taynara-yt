@@ -1,4 +1,4 @@
-- 🌱 Pós-graduanda em Teste de Software
+- 🌱 Pós-graduada em Teste de Software
 
  <div>
   <a href="https://github.com/taynara-yt">
